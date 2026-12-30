@@ -3,12 +3,15 @@
 Independent software studio building strictly passive web diagnostics, email deliverability hygiene checks, and HTTP-first Apify / MCP tools for engineering teams and AI agents.
 
 [![TowerGuard](https://www.gettowerguard.com/api/badge?domain=www.gettowerguard.com)](https://www.gettowerguard.com/?domain=www.gettowerguard.com)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/carthagesys/towerguard-mcp)
+[![carthagesys/towerguard-mcp MCP server](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp/score)
 
 ## Production Portfolio
 
 | Product | Category | Description | Link |
 | --- | --- | --- | --- |
-| **towerguard-mcp** | Open-Source MCP | Token-optimized stdio MCP server (`npx -y towerguard-mcp`) for Claude Desktop, Cursor & Windsurf (passive audits, DMARC risk, badges) | [npm](https://www.npmjs.com/package/towerguard-mcp) / [GitHub](https://github.com/carthagesys/towerguard-mcp) / [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp) |
+| **ChargeGuard Lite** | Shopify App | Flat-fee (`$49`/`$79`/mo, `0%` rev-share), strictly read-only chargeback evidence PDF packs for Shopify Payments disputes (Submitted to Shopify App Store Review) | [chargeguard.carthagesystems.com](https://chargeguard.carthagesystems.com) |
+| **towerguard-mcp** | Open-Source MCP | Token-optimized stdio MCP server (`npx -y towerguard-mcp`) for Claude Desktop, Cursor & Windsurf. Merged on 3 Awesome-MCP lists (TensorBlock, Sagargupta16, WagnerAgent). | [npm](https://www.npmjs.com/package/towerguard-mcp) / [mcpservers.org](https://mcpservers.org/servers/carthagesys/towerguard-mcp) / [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp) / [GitHub](https://github.com/carthagesys/towerguard-mcp) |
 | **TowerGuard** | Web App & Kit | Free passive HTTP, TLS, security header, and SPF/DMARC launch auditor (0-100 score, live SVG badge, benchmark report, fix kits) | [gettowerguard.com](https://www.gettowerguard.com) |
 | **CiteReady** | AI Search (GEO) | Passive `llms.txt`, AI crawler (`robots.txt`), JSON-LD, and Open Graph readiness auditor with tailored `llms.txt` generation | [carthagesystems.com/citeready](https://www.carthagesystems.com/citeready) |
 | **Launch Security Scout** | Apify / MCP Actor | Deterministic 0-100 passive launch-readiness JSON audit (`carthagesys/carthage-launch-security-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-launch-security-scout) |

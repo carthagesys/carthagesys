@@ -8,6 +8,7 @@ Independent software studio building strictly passive web diagnostics, email del
 
 | Product | Category | Description | Link |
 | --- | --- | --- | --- |
+| **towerguard-mcp** | Open-Source MCP | Token-optimized stdio MCP server for Claude Desktop, Cursor & Windsurf (passive audits, DMARC risk, badges) | [GitHub](https://github.com/carthagesys/towerguard-mcp) |
 | **TowerGuard** | Web App & Kit | Free passive HTTP, TLS, security header, and SPF/DMARC launch auditor (0-100 score, live SVG badge, benchmark report, fix kits) | [gettowerguard.com](https://www.gettowerguard.com) |
 | **Launch Security Scout** | Apify / MCP Actor | Deterministic 0-100 passive launch-readiness JSON audit (`carthagesys/carthage-launch-security-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-launch-security-scout) |
 | **Domain Intel Scout** | Apify / MCP Actor | Passive tech-stack, MX/SPF email provider, explicit public link, and security snapshot enrichment (`carthagesys/carthage-domain-intel-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-domain-intel-scout) |

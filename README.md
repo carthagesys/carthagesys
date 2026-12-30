@@ -8,7 +8,7 @@ Independent software studio building strictly passive web diagnostics, email del
 
 | Product | Category | Description | Link |
 | --- | --- | --- | --- |
-| **towerguard-mcp** | Open-Source MCP | Token-optimized stdio MCP server for Claude Desktop, Cursor & Windsurf (passive audits, DMARC risk, badges) | [GitHub](https://github.com/carthagesys/towerguard-mcp) |
+| **towerguard-mcp** | Open-Source MCP | Token-optimized stdio MCP server (`npx -y towerguard-mcp`) for Claude Desktop, Cursor & Windsurf (passive audits, DMARC risk, badges) | [npm](https://www.npmjs.com/package/towerguard-mcp) / [GitHub](https://github.com/carthagesys/towerguard-mcp) / [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp) |
 | **TowerGuard** | Web App & Kit | Free passive HTTP, TLS, security header, and SPF/DMARC launch auditor (0-100 score, live SVG badge, benchmark report, fix kits) | [gettowerguard.com](https://www.gettowerguard.com) |
 | **CiteReady** | AI Search (GEO) | Passive `llms.txt`, AI crawler (`robots.txt`), JSON-LD, and Open Graph readiness auditor with tailored `llms.txt` generation | [carthagesystems.com/citeready](https://www.carthagesystems.com/citeready) |
 | **Launch Security Scout** | Apify / MCP Actor | Deterministic 0-100 passive launch-readiness JSON audit (`carthagesys/carthage-launch-security-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-launch-security-scout) |

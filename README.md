@@ -14,6 +14,7 @@ Independent software studio building strictly passive web diagnostics, email del
 | **Launch Security Scout** | Apify / MCP Actor | Deterministic 0-100 passive launch-readiness JSON audit (`carthagesys/carthage-launch-security-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-launch-security-scout) |
 | **Domain Intel Scout** | Apify / MCP Actor | Passive tech-stack, MX/SPF email provider, explicit public link, and security snapshot enrichment (`carthagesys/carthage-domain-intel-scout`) | [Apify Store](https://apify.com/carthagesys/carthage-domain-intel-scout) |
 | **Shopify Store Intel** | Apify / MCP Actor | HTTP-first Shopify catalog price/discount/stock stats, installed apps/pixels, and DMARC deliverability risk (`carthagesys/carthage-shopify-store-intel`) | [Apify Store](https://apify.com/carthagesys/carthage-shopify-store-intel) |
+| **Domain Contact Enricher** | Apify / MCP Actor | Flat `$4/1K` unique domains: emails, Cloudflare decode, phones, socials, JSON-LD, and MX deliverability (`carthagesys/domain-contact-enricher`) | [Apify Store](https://apify.com/carthagesys/domain-contact-enricher) |
 | **AI Search & llms.txt GEO Auditor** | Apify / MCP Actor | Passive `llms.txt`, AI crawler policy, JSON-LD, and Open Graph audit with generated `llms.txt` drafts (`carthagesys/carthage-llms-txt-geo-auditor`) | [Apify Store](https://apify.com/carthagesys/carthage-llms-txt-geo-auditor) |
 
 ## Live Research

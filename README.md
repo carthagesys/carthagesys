@@ -23,9 +23,18 @@ Independent software studio building strictly passive web diagnostics, email del
 
 ## Live Research
 
+- [614-Store US Shopify ScriptTag Benchmark (March 1, 2027)](https://github.com/carthagesys/shopify-scripttag-audit/blob/main/BENCHMARK-MARCH-2027.md) ([DEV.to](https://dev.to/carthagesys/we-checked-614-us-shopify-stores-60-days-before-the-march-1-2027-scripttag-shutdown-2p14) / [Hashnode](https://carthagesys.hashnode.dev/we-checked-614-us-shopify-stores-60-days-before-the-march-1-2027-scripttag-shutdown))
+- [Fixing Shopify Expiring Offline Token Race Conditions (Jan 15 / Apr 1, 2027)](https://dev.to/carthagesys/fixing-shopify-expiring-offline-token-race-conditions-before-the-jan-15-and-apr-1-2027-cutoffs-14o)
 - [Show HN Launch Security Benchmark (Dec 2026, n=24)](https://www.gettowerguard.com/benchmark)
 - [Hardening Cursor, Lovable, Bolt & Replit Launches](https://www.gettowerguard.com/guides/vibe-coded-saas-launch-security)
 - [Cloudflare SPF, DMARC & CAA DNS Setup Guide](https://www.gettowerguard.com/guides/cloudflare-spf-dmarc-caa)
+
+## Async Fixed-Fee Sprints (Zero Zoom Calls)
+
+Scoped in writing via [carthagesystems.com/intake](https://www.carthagesystems.com/intake) or `ops@carthagesystems.com` (Polar checkout or direct Wise Business invoice):
+- **Shopify ScriptTag March 1 Audit**: `$99` single store | `$249` 5-store agency wholesale pack (JSON/CSV/MD/PDF + portfolio rollup PDF)
+- **Shopify Expiring Offline Token Rescue**: `$495` (24-48h PR fixing `refresh_token` persistence & rotation race conditions)
+- **DMARC & Deliverability Sprint**: `$499` (SPF cleanup, staged `p=reject` + 90-day monitoring)
 
 ## Operating Standards
 
